@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2027-01-02T10:18:33.255Z",
+  "startDate": "20270101",
+  "days": 40,
+  "counts": {
+    "stops": 35433,
+    "patterns": 12822,
+    "trips": 415581,
+    "profiles": 97469,
+    "transfers": 359564
+  },
+  "rawBytes": 42646644,
+  "gzBytes": 6707745
+}
